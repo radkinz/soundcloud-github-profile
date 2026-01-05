@@ -25,7 +25,7 @@ class Track:
 # ----------------------------
 
 _SC_BASE = "https://soundcloud.com"
-MAX_POOL = 11
+MAX_POOL = 10
 _UA = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
     "AppleWebKit/537.36 (KHTML, like Gecko) "
