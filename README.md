@@ -8,7 +8,7 @@ Inspired by [spotify-github-profile](https://github.com/kittinan/spotify-github-
 
 ## Demo
 
-<img src="https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&pool=11" />
+<img src="https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&pool=10&v3" />
 
 ---
 
